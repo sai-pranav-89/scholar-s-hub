@@ -1,2 +1,2 @@
-# scholar-s-hub
+Core Functionality: Users upload, categorize by subject/grade, and access videos with quizzes and analytics for tracking engagement ��.User Roles: Faculty create lectures; students view, comment, and collaborate in real-time sessions ��.Differentiation from YouTube: Ad-free, moderated content, no distractions like unrelated recommendations ��.Integration: Embed in LMS like Canvas or Moodle for seamless campus use ��.Scalability: Handle concurrent streams during peak times like exams via adaptive bitrate �.# scholar-s-hub
 online video learning
